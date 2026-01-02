@@ -2731,7 +2731,8 @@
           },
           "gcp": {
             "europe-west1": "gs://hail-datasets-europe-west1/ClinVar/2019-07/GRCh38/variant_summary.ht",
-            "us-central1": "gs://hail-datasets-us-central1/ClinVar/2019-07/GRCh38/variant_summary.ht"
+            "us-central1": "gs://hail-datasets-us-central1/ClinVar/2019-07/GRCh38/variant_summary.ht",
+            "asia-southeast2": "gs://hail-datasets-asia-southeast2/ClinVar/2019-07/GRCh38/variant_summary.ht"
           }
         },
         "version": "2019-07"
