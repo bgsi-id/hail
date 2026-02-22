@@ -308,7 +308,7 @@ $(WHEEL): copy-py-files
 # if the DEPLOY_REMOTE flag is not set, then deploy init scripts into a dev-username location
 ifndef DEPLOY_REMOTE
 DEV_CLARIFIER ?= $(shell whoami)-dev
-cloud_base ?= gs://hail-30-day/hailctl/dataproc/$(DEV_CLARIFIER)/$(HAIL_VERSION)
+cloud_base ?= gs://hail-datasets-asia-southeast2/hailctl/dataproc/$(DEV_CLARIFIER)/$(HAIL_VERSION)
 UPLOAD_RETENTION =
 else
 cloud_base := gs://hail-common/hailctl/dataproc/$(HAIL_PIP_VERSION)

@@ -301,9 +301,9 @@ class DB:
     """
 
     _valid_key_properties: ClassVar = {'gene', 'unique'}
-    _valid_regions: ClassVar = {'us', 'us-central1', 'europe-west1'}
+    _valid_regions: ClassVar = {'us', 'us-central1', 'europe-west1', 'asia-southeast2'}
     _valid_clouds: ClassVar = {'gcp', 'aws'}
-    _valid_combinations: ClassVar = {('us', 'aws'), ('us-central1', 'gcp'), ('europe-west1', 'gcp')}
+    _valid_combinations: ClassVar = {('us', 'aws'), ('us-central1', 'gcp'), ('europe-west1', 'gcp'), ('asia-southeast2', 'gcp')}
 
     def __init__(
         self,

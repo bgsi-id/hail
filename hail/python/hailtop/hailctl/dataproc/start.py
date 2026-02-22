@@ -127,7 +127,7 @@ MACHINE_MEM = {
 
 VEP_SUPPORTED_REGIONS = {'us-central1', 'europe-west1', 'europe-west2', 'australia-southeast1', 'asia-southeast2'}
 
-ANNOTATION_DB_BUCKETS = ["hail-datasets-us-central1", "hail-datasets-europe-west1"]
+ANNOTATION_DB_BUCKETS = ["hail-datasets-us-central1", "hail-datasets-europe-west1", "hail-datasets-asia-southeast2"]
 
 IMAGE_VERSION = '2.3.17-debian12'
 

@@ -58,7 +58,7 @@ def load_dataset(
     :class:`.Table`, :class:`.MatrixTable`, or :class:`.BlockMatrix`
     """
 
-    valid_regions = {'us', 'us-central1', 'europe-west1'}
+    valid_regions = {'us', 'us-central1', 'europe-west1', 'asia-southeast2'}
     if region not in valid_regions:
         raise ValueError(
             f'Specify valid region parameter, received: region={region!r}.\nValid region values are {valid_regions}.'
